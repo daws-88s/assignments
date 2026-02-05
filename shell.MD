@@ -1,6 +1,6 @@
 # 🐧 Shell Scripting Practice Problems
 
-## 📂 Problems
+## Problems
 
 **NOTE:** You can find the supporting files in this repo
 
@@ -11,7 +11,7 @@ Write a script that accepts a filename (or path) as a **command-line argument** 
 - It is **writable**  
 - Or it is **not present**  
 
-👉 **Extension**: If the argument is a **directory**, list all files inside it.
+**Extension**: If the argument is a **directory**, list all files inside it.
 
 ---
 
@@ -21,7 +21,7 @@ Write a script that accepts a filename and prints:
 - The **number of words**  
 - The **number of characters**  
 
-⚠️ Handle edge cases:  
+Handle edge cases:  
 - Empty file  
 - Non-existent file  
 - Permission denied  
